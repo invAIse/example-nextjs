@@ -1,0 +1,23 @@
+{
+  "name": "invaise-nextjs-example",
+  "private": true,
+  "version": "0.1.0",
+  "description": "invAIse SDK example: hosted checkout, licence keys and webhooks in a Next.js app.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@invaise/sdk": "^0.1.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "typescript": "^5.9"
+  }
+}
